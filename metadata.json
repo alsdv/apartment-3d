@@ -1,0 +1,6 @@
+{
+  "name": "شقة إسكان اجتماعي — 90 m² 3D Walkthrough",
+  "description": "Interactive 3D walkthrough of a 90 square metre apartment with reception, balcony, hallway, kitchen, bathroom, and three bedrooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
